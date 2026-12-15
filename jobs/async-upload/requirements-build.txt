@@ -8,6 +8,8 @@ calver==2025.10.20
     # via trove-classifiers
 cython==3.3.2
     # via pyyaml
+dunamai==1.26.5
+    # via uv-dynamic-versioning
 expandvars==1.1.2
     # via
     #   frozenlist
@@ -16,8 +18,10 @@ expandvars==1.1.2
 flit-core==3.12.0
     # via
     #   click
+    #   jinja2
     #   markdown-it-py
     #   mdurl
+    #   truststore
     #   typing-extensions
 flit-core==4.2.0
     # via
@@ -30,8 +34,8 @@ hatch-fancy-pypi-readme==25.1.0
     # via
     #   attrs
     #   filelock
-    #   httpcore
-    #   httpx
+    #   httpcore2
+    #   httpx2
     #   pydantic
     #   python-sbom
 hatch-vcs==0.5.0
@@ -51,17 +55,21 @@ hatchling==1.33.0
     #   fsspec
     #   hatch-fancy-pypi-readme
     #   hatch-vcs
-    #   httpcore
-    #   httpx
+    #   httpcore2
+    #   httpx2
     #   platformdirs
-    #   puccinialin
     #   pydantic
     #   pygments
     #   python-sbom
     #   typing-inspection
     #   urllib3
+    #   uv-dynamic-versioning
 installer==1.1.0
     # via python-sbom
+jinja2==3.1.6
+    # via uv-dynamic-versioning
+markupsafe==3.0.4
+    # via jinja2
 maturin==1.16.0
     # via
     #   hf-xet
@@ -87,6 +95,7 @@ pluggy==1.7.0
 poetry-core==2.5.0
     # via
     #   aiohappyeyeballs
+    #   dunamai
     #   model-registry
     #   pkgconfig
     #   rich
@@ -111,11 +120,17 @@ setuptools-scm==10.3.4
 setuptools-scm==7.1.0
     # via python-dateutil
 tomlkit==0.15.3
-    # via hatchling
+    # via
+    #   hatchling
+    #   uv-dynamic-versioning
 trove-classifiers==2026.9.21.13
     # via hatchling
 typing-extensions==4.16.0 ; python_version >= "3.11" and python_version < "4.0"
     # via setuptools-scm
+uv-dynamic-versioning==0.14.1
+    # via
+    #   httpcore2
+    #   httpx2
 vcs-versioning==2.6.0
     # via setuptools-scm
 wheel==0.48.0
@@ -141,6 +156,7 @@ setuptools==84.2.1
     #   certifi
     #   eval-type-backport
     #   frozenlist
+    #   markupsafe
     #   maturin
     #   multidict
     #   nest-asyncio2
